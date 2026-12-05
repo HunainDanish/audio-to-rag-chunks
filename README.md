@@ -1,5 +1,7 @@
 # Audio to RAG chunks
 
+![cover](assets/cover.png)
+
 Turn podcasts, interviews, lectures or meeting recordings (including Urdu, Hindi and code-switched English) into timestamped, sentence-aware, overlapping chunks with embeddings, ready for a RAG or semantic-search index. Use when the user wants to transcribe audio/video and make it searchable, build a knowledge base from recordings, or chunk and embed transcripts.
 
 An agent skill in the open **SKILL.md** format. It works with Claude Code, Codex CLI, Cursor, Gemini CLI, VS Code Copilot and other agents that load skills.
